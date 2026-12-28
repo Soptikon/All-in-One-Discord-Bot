@@ -67,4 +67,8 @@ Paid custom work is available on [Discord](https://discord.gg/MVRJuyw65d).
 
 ## License
 
-You can use and change this bot for free on your own servers. Selling it, changed or not, is not allowed.
+[PolyForm Noncommercial 1.0.0](LICENSE). You can use, change and share this bot for free for noncommercial purposes.
+Selling it or using it commercially, changed or not, is not allowed. For a commercial license, ask on
+[Discord](https://discord.gg/MVRJuyw65d).
+
+The Inter font in `assets` has its own license, the [SIL Open Font License 1.1](https://openfontlicense.org).
